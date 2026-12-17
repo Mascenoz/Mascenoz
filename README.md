@@ -5,7 +5,7 @@
 </p>
 
 <div align="center">
-  <h1>Olá, eu sou João de Souza! 👋</h1>
+  <h1> Eai, eu sou João de Souza!🫡</h1>
   <h3>Estudante na UEPB | Python</h3>
   <p>📍 Campina Grande, Paraíba - Brasil</p>
 </div>
