@@ -1,10 +1,4 @@
 <p align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOHN4eGMwN2xpNWU3NDdsbTByZjB6emowcGY2dDdoZnFxNW01c29keiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/CStiZFSxnnlr5nqkSU/giphy.gif" width="500" alt="Banner animado" />
-</p>
-
-<br/>
-
-<p align="center">
   <i>"Brechas serão vossos caminhos, pois tudo que é fácil é vão<br>
   E nossos sóis nem cabem nelas."</i><br>
   <sub>— Sant</sub>
@@ -19,6 +13,12 @@
 <br/>
 
 De Campina Grande (PB) e graduando em Ciência da Computação pela UEPB, gosto de aprender na prática — indo da lógica por trás dos algoritmos até aplicações web completas. Hoje concentro meus projetos em Python, combinando Flask, SQLite, HTML5. Falo inglês e uso o idioma tanto para leitura técnica quanto para colaboração em projetos. 💻⚡
+
+<br/>
+
+<div align="center">
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOHN4eGMwN2xpNWU3NDdsbTByZjB6emowcGY2dDdoZnFxNW01c29keiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/CStiZFSxnnlr5nqkSU/giphy.gif" width="500" alt="Banner animado" />
+</div>
 
 <br/>
 
@@ -55,4 +55,3 @@ De Campina Grande (PB) e graduando em Ciência da Computação pela UEPB, gosto 
 </div>
 
 <br/>
-
