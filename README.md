@@ -22,6 +22,6 @@
 
 <div align="center"> <img height="160em" src="https://github-readme-stats.vercel.app/api?username=Mascenoz&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/> <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mascenoz&layout=compact&langs_count=6&theme=tokyonight"/> </div>
 
-<div align="left"> <a href="https://linkedin.com/in/SEU_LINKEDIN" target="_blank"> <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /> </a> <a href="mailto:seu.email@exemplo.com"> <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /> </a> </div>
+<div align="left"> <a href="https://www.linkedin.com/in/jo%C3%A3o-de-souza-masceno-aaba832a9/" target="_blank"> <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /> </a> <a href="mailto:joaodesouza878@gmail.com"> <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /> </a> </div>
 
 <br/>
